@@ -1,4 +1,4 @@
-# quarkus-db-mcp-server
+# quarkus-db-mcp-server [![M8ven Score](https://m8ven.ai/badge/mcp/kirankumarhm-quarkus-postgres-mcp-server-ppd3j2?v=fa9b37b100ab82828effe19dc70422f7)](https://m8ven.ai/mcp/kirankumarhm-quarkus-postgres-mcp-server-ppd3j2?s=readme)
 
 A production-grade, **read-only PostgreSQL MCP (Model Context Protocol) server** built with **Quarkus 3 (Java 21)**, **Quarkiverse MCP Server** (`stdio` + Streamable HTTP), **Agroal** connection pooling, **SmallRye Health**, and **Micrometer Prometheus** metrics.
 
